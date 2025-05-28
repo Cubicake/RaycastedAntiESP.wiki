@@ -1,6 +1,8 @@
+
+***
 # Configuration
 
-snapshot-refresh-interval: 60     # seconds between chunk snapshot refresh, won't change without restart
+```snapshot-refresh-interval: 60     # seconds between chunk snapshot refresh, won't change without restart
 
 engine-mode: 1                    # 1 = straight-line; 2 = predictive and straight-line
 
@@ -22,6 +24,8 @@ recheck-interval: 20              # ticks between forced rechecks for visible en
 
 check-tile-entities: false        # check tile entities for occlusion
 
-tile-entity-recheck-interval: 0   # seconds between forced rechecks for visible tile entities. If set to 0, they will never be rechecked.
+tile-entity-recheck-interval: 0   # seconds between forced rechecks for visible tile entities. If set to 0, they will never be rechecked.```
+
+***
 
 The above is the default configuration file
