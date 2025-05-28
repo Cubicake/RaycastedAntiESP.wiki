@@ -5,7 +5,6 @@
 ```snapshot-refresh-interval: 60     # seconds between chunk snapshot refresh, won't change without restart
 
 engine-mode: 1                    # 1 = straight-line; 2 = predictive and straight-line
-
 max-occluding-count: 3            # blocks before blocking
 
 debug-mode: false                 # enable debug particles
