@@ -1,0 +1,3 @@
+When `cull-players` is set to true and a player `x` is hidden from another player `y`, player `y` will no longer see player `x` in the tablist due to a limitation in the PaperMC api. There are two solutions to this issue: Installing PacketEvents or using [TAB's Layout feature.](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout).
+
+Note: When using PacketEvents to fix the tablist, all PlayerInfoRemove packets not sent by Raycasted Entity Occlusions will be blocked. This may cause incompatibilities with other plugins.
