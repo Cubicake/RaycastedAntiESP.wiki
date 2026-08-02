@@ -1,2 +1,1 @@
-Welcome to the RaycastedEntityOcclusion wiki!
-WIP
+Welcome to the RaycastedAntiESP wiki!
