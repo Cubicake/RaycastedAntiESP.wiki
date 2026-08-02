@@ -1,6 +1,7 @@
 ## General Notes
 
-Distances are measured in blocks unless a setting says otherwise. Minecraft normally runs at 20 ticks per second, so a one tick interval is approximately 50 milliseconds or 0.05 seconds.
+* Distances are measured in blocks unless a setting says otherwise. 
+* Minecraft normally runs at 20 ticks per second, so a one tick interval is approximately 50 milliseconds or 0.05 seconds.
 
 ## Shared Configurations
 
