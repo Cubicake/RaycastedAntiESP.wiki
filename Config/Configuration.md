@@ -26,7 +26,7 @@ Very high values substantially weaken RaycastedAntiESP's efficacy.
 
 `always-show-radius: 8`
 
-Always shows players entities the configured distance, without checking line of sight.
+Always shows entities within the configured distance (in blocks) of the player, without checking line of sight.
 
 The default radius of 8 blocks helps prevent close-range combat problems. Nearby entities remain visible even when a wall edge, partial block, network delay, or raycasting approximation would otherwise hide them.
 
