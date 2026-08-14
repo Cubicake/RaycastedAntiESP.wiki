@@ -8,9 +8,9 @@ There is a common misconception that Minecraft servers run on a single thread. W
 
 ### The main thread
 The main thread handles the core gameplay loop, including ticking entities and blocks, player actions, etc. When people say Minecraft is single-threaded, it is this main thread they are referring to.
-### Netty Networking Threads
+### Netty networking threads
 The server and clients communicate by sending packets of information between to each other. Netty is a framework which provides the building-blocks for this networking in Minecraft. The Netty threads handle serialising data from the server into packet form to send to the client, and deserialising packets sent by the client to pass to the main thread for processing. Each player is assigned to a specific Netty thread, which does not change for the duration the player is connected. All packets to/from a single player are sent using that players' Netty thread.
-### Chunk Worker Threads
+### Chunk worker threads
 Chunk loading and generation can be expensive, so modern vanilla Minecraft performs some of this work on separate worker threads rather than doing everything on the main thread. These workers handle parts of the chunk generation and loading pipeline which can safely be performed in parallel. Work which needs to interact with the live world or other main-thread-only state is still passed back to the main thread.
 
 Paper builds on this system with its own chunk scheduling and I/O infrastructure. It moves more of the chunk loading, generation, and saving pipeline away from the main thread, and better schedules this work across worker threads. This reduces the amount of time the main thread spends waiting for chunks, particularly when players are moving quickly into areas which have not yet been generated.
