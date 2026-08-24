@@ -14,9 +14,11 @@ The following configuration options are shared across multiple checks. The word 
 
 `max-occluding-count: 3`
 
-* `max-occluding-count: 1` hides a target behind one blocking block.
-* `max-occluding-count: 3` allows two blocking blocks, then hides the target at the third.
-* `max-occluding-count: 0` effectively hides any target that is outside the always-visible radius and requires a raycast.
+* `max-occluding-count: 1` will pass through one occluding block and hide any targets behind at least two occluding blocks
+* `max-occluding-count: 3` will pass through two block and hide any targets behind at least three occluding blocks
+* `max-occluding-count: 0` will hide any targets behind any occluding blocks
+
+Occluding blocks are mostly determined via [Paper's API](https://jd.papermc.io/paper/26.2/org/bukkit/Material.html#isOccluding()). In essence, if the block can conduct redstone and blocks light, it will be considered occluding. Note: Barrier blocks are considered occluding by Minecraft, but they have been overridden to be considered non-occluding for RaycastedAntiESP.
 
 It can take up to `{the player's ping in ms} + 100ms` for a player to be shown an entity once they are supposed to be able to, so `max-occluding-count` provides a buffer, showing entities pre-emptively shortly before the player would actually be able to see the entity. Lower values hide players more aggressively. Higher values reveal entities earlier as they approach corners, gaps, and thin walls. This buffer helps offset network delay and the time needed to process visibility changes.
 
