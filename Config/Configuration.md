@@ -15,7 +15,7 @@ The following configuration options are shared across multiple checks. The word 
 `max-occluding-count: 3`
 
 * `max-occluding-count: 1` will pass through one occluding block and hide any targets behind at least two occluding blocks
-* `max-occluding-count: 3` will pass through two block and hide any targets behind at least three occluding blocks
+* `max-occluding-count: 3` will pass through three blocks and hide any targets behind at least four occluding blocks
 * `max-occluding-count: 0` will hide any targets behind any occluding blocks
 
 Occluding blocks are mostly determined via [Paper's API](https://jd.papermc.io/paper/26.2/org/bukkit/Material.html#isOccluding()). In essence, if the block can conduct redstone and blocks light, it will be considered occluding. Note: Barrier blocks are considered occluding by Minecraft, but they have been overridden to be considered non-occluding for RaycastedAntiESP.
